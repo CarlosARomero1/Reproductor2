@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:padding="24dp"
+        android:orientation="vertical"
+        android:background="@color/black"
+
+>
+
+
+    <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/username"
+            android:hint="@string/Login"
+            android:inputType="textEmailAddress"
+            android:minHeight="48dp"
+            android:textColorHint="@color/white"
+            android:textColor="@color/white"
+    />
+    <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/password"
+            android:hint="@string/password"
+            android:inputType="textPassword"
+            android:minHeight="48dp"
+            android:layout_marginTop="10dp"
+            android:textColorHint="@color/white"
+            android:textColor="@color/white"
+
+    />
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/aceptar"
+            android:minHeight="48dp"
+            android:layout_marginTop="10dp"
+            android:id="@+id/aceptarLogin"
+            android:backgroundTint="@color/purple_200"
+            />
+
+
+
+
+</LinearLayout>
